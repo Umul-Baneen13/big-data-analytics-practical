@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+data/
+work/
+*.csv
+*.jsonl
+*.npy
+*.safetensors
+*.key
+*.pem
